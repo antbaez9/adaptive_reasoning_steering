@@ -1,0 +1,54 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is 9 + 5?",
+      "answer": 14
+    },
+    {
+      "id": 2,
+      "question": "What is 18 - 9?",
+      "answer": 9
+    },
+    {
+      "id": 3,
+      "question": "What is 7 × 5?",
+      "answer": 35
+    },
+    {
+      "id": 4,
+      "question": "What is 24 ÷ 6?",
+      "answer": 4
+    },
+    {
+      "id": 5,
+      "question": "What is 25% of 60?",
+      "answer": 15
+    },
+    {
+      "id": 6,
+      "question": "What is 24% of 325?",
+      "answer": 78
+    },
+    {
+      "id": 7,
+      "question": "What is 215 - 68 + 92?",
+      "answer": 239
+    },
+    {
+      "id": 8,
+      "question": "What is 17 × 14?",
+      "answer": 238
+    },
+    {
+      "id": 9,
+      "question": "What is the cube of 6?",
+      "answer": 216
+    },
+    {
+      "id": 10,
+      "question": "What is 144 ÷ 12 + 25?",
+      "answer": 37
+    }
+  ]
+}

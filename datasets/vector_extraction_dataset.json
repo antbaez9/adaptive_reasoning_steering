@@ -1,0 +1,104 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is 8 + 3?",
+      "answer": 11
+    },
+    {
+      "id": 2,
+      "question": "What is 15 - 7?",
+      "answer": 8
+    },
+    {
+      "id": 3,
+      "question": "What is 6 × 4?",
+      "answer": 24
+    },
+    {
+      "id": 4,
+      "question": "What is 20 ÷ 5?",
+      "answer": 4
+    },
+    {
+      "id": 5,
+      "question": "What is 50% of 40?",
+      "answer": 20
+    },
+    {
+      "id": 6,
+      "question": "What is the square root of 49?",
+      "answer": 7
+    },
+    {
+      "id": 7,
+      "question": "What is 3²?",
+      "answer": 9
+    },
+    {
+      "id": 8,
+      "question": "What is 12 + 8 - 5?",
+      "answer": 15
+    },
+    {
+      "id": 9,
+      "question": "What is 2 × 7 + 3?",
+      "answer": 17
+    },
+    {
+      "id": 10,
+      "question": "What is 30 ÷ 6?",
+      "answer": 5
+    },
+    {
+      "id": 11,
+      "question": "What is 25% of 80?",
+      "answer": 20
+    },
+    {
+      "id": 12,
+      "question": "What is 10 - 3 + 7?",
+      "answer": 14
+    },
+    {
+      "id": 13,
+      "question": "What is 5 × 5?",
+      "answer": 25
+    },
+    {
+      "id": 14,
+      "question": "What is 2 squared?",
+      "answer": 8
+    },
+    {
+      "id": 15,
+      "question": "What is 18 ÷ 3 + 2?",
+      "answer": 8
+    },
+    {
+      "id": 16,
+      "question": "What is 4 × 3 - 6?",
+      "answer": 6
+    },
+    {
+      "id": 17,
+      "question": "What is the square root of 64?",
+      "answer": 8
+    },
+    {
+      "id": 18,
+      "question": "What is 100 - 45?",
+      "answer": 55
+    },
+    {
+      "id": 19,
+      "question": "What is 7 + 6 × 2?",
+      "answer": 19
+    },
+    {
+      "id": 20,
+      "question": "What is 10% of 200?",
+      "answer": 20
+    }
+  ]
+}
